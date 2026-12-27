@@ -1,2 +1,2 @@
-# 2026-Wave-Web-Creative-Coding-for-Computer-Musicians
+# 2026-Web-Wave-Creative-Coding-for-Computer-Musicians
 
