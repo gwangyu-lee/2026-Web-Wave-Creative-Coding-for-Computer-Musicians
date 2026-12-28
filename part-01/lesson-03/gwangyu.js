@@ -70,11 +70,58 @@ if (score >= 85) {
 }
 
 // 반복문과 if문을 중첩해서 사용
+{
+    let text = "";
+text += " *";
+console.log(text);
+text += " *";
+console.log(text);
+text += " *";
+    console.log(text);
+}
+
+
+const A =  ["*", "-", "-", "-", "-", "-", "-", "-", "-"];
+console.log(A.join(" ")); 
+
+for (let i = 0; i < A.length-1; i++) {
+    // console.log("loop" + i);
+    if (A[i] == "*") {
+        A[i] = "-";
+        A[i+1] = "*";
+        console.log(A.join(" ")); 
+    }
+}
+
+// if (A[0] == "*") {
+//     A[0] = "-";
+//     A[1] = "*";
+//     console.log(A.join(" ")); 
+// }
+// if (A[1] == "*") {
+//     A[1] = "-";
+//     A[2] = "*";
+//     console.log(A.join(" ")); 
+// }
+// if (A[2] == "*") {
+//     A[2] = "-";
+//     A[3] = "*";
+//     console.log(A.join(" ")); 
+// }
+// if (A[3] == "*") {
+//     A[3] = "-";
+//     A[4] = "*";
+//     console.log(A.join(" ")); 
+// }
 
 let text = "";
-text += " *";
-console.log(text);
-text += " *";
-console.log(text);
-text += " *";
+for (let j = 0; j < 5; j++) {
+    for (let i = 0; i < 5; i++) {
+        if (i == 0) {
+            text += " 0";
+        } else {
+            text += " 1";
+        }
+    }
+}
 console.log(text);
