@@ -114,14 +114,14 @@ for (let i = 0; i < A.length-1; i++) {
 //     console.log(A.join(" ")); 
 // }
 
-let text = "";
-for (let j = 0; j < 5; j++) {
-    for (let i = 0; i < 5; i++) {
-        if (i == 0) {
+for (let j = 0; j < 10; j++) {
+    let text = "";
+    for (let i = 0; i < 10; i++) {
+        if (i == j) {
             text += " 0";
         } else {
             text += " 1";
         }
     }
+    console.log(text);
 }
-console.log(text);
