@@ -61,6 +61,14 @@ Use `for (initialization; condition; update)` when you want explicit control ove
 }
 ```
 
+For a fixed number of iterations, use a number in the condition. This loop runs when `i` is `0`, `1`, `2`, and `3`. After each pass, `i++` adds `1`. When `i` reaches `4`, the condition is false and the loop stops.
+
+```js
+for (let i = 0; i < 4; i++) {
+  console.log(i); // 0, 1, 2, 3
+}
+```
+
 ## 3. Repeating While a Condition Holds (`while` and `do...while`)
 
 A `while` loop checks its condition first. If the condition is already false, the body runs zero times. For the loop to finish, something must make the condition false, such as updating a value used in the condition.

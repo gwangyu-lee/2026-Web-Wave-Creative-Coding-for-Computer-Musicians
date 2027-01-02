@@ -73,11 +73,29 @@ if (score >= 95) {
 
 const A =  ["*", "-", "-", "-", "-"];
 console.log(A.join(" ")); 
-if (A[0] == "*") {
-    A[0] = "-";
-    A[1] = "*";
-    console.log(A.join(" ")); 
+
+for (let i = 0 ; i < A.length-1; i++) {
+   // console.log(A.join(" "));
+
+    if (A[i] == "*") {
+        A[i] = "-";
+        A[i + 1] = "*";
+        console.log(A.join(" ")); 
+    }
+
 }
+
+const B =  ["#", ".", "#", ".", "#"];
+const C =  [".", "#", ".", "#", "."];
+//console.log(B.join(" ")); 
+//console.log(C.join(" "));
+
+for (let i = 0 ; i < 2; i++) {
+    if (B[4] == "#") {
+        console.log(B.join(" ")); 
+        console.log(C.join(" "));
+    }}
+    console.log(B.join(" "));
 
 
 
