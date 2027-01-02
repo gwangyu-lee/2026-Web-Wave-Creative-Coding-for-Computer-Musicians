@@ -41,3 +41,35 @@ for (let i = 0; i < 5; i++) {
 
 }
 
+{
+  const H = ["# ", "# ", "# ", "# ", "# "];
+  const I = ["# ", ". ", ". ", ". ", "# "];
+  
+  for (let row = 0; row < 3; row++) {
+    const isEven = row % 2 == 0;
+
+    if (isEven) {
+      console.log(H.join(" "));   
+    } else {
+     console.log(I.join(" "));     
+     console.log(I.join(" "));  
+     console.log(I.join(" "));  
+    }
+  }
+}
+
+
+for (let row = 0; row < 5; row++) {
+  let text = "";
+  for (let col = 0; col < 5; col++) {
+    if ((row + col) % 3 === 0) {
+      text += "# ";
+    }
+    else {
+      text += ". ";
+    }
+  }
+  console.log(text);
+
+}
+
