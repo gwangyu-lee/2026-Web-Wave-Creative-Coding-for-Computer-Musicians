@@ -1,10 +1,3 @@
-
-
-
-
-
-
-
 const B = ["*", ".", ".", ".", "."];
 console.log(B.join(" "));
 
@@ -16,12 +9,6 @@ for (let i = 0; i < B.length - 1; i++) {
   }
 }
 
-
-
-
-
-
-
 {
   const tracks = ["# # # # #", "#  .  .  .  #"];
 
@@ -29,11 +16,11 @@ for (let i = 0; i < B.length - 1; i++) {
     const isEven = row % 2 === 0;
 
     if (isEven) {
-      console.log(tracks[0]);       
+      console.log(tracks[0]);
     } else {
       console.log(tracks[1]);
       console.log(tracks[1]);
-      console.log(tracks[1]);       
+      console.log(tracks[1]);
     }
   }
 }
@@ -59,27 +46,25 @@ printCheckor(5, 5);
 // 8*8
 printCheckor(8, 8);
 
-
 const study = ["gwangyu", "jeongwon", "sayoon"];
 
 let myNumber = 1;
 
-for (let i = 0; i <= 4; i += 1) {
-  console.log(i);
-}
-
+// for (let i = 0; i <= 4; i += 1) {
+//   console.log(i);
+// }
 
 {
   const tracks = ["# .  .  #  .", ".  .  #  .  .", ".  #  .  .  #"];
 
-  for (let row = 0; row < 4; row += 1) {
+  for (let row = 0; row < 5; row += 1) {
     const i = (row + 3) % 3;
-
+    // console.log(i);
     if (i == 0) {
-      console.log(tracks[0]);       
+      console.log(tracks[0]);
     } else if (i == 1) {
       console.log(tracks[1]);
-    } else (i == 2); {
+    } else if (i == 2) {
       console.log(tracks[2]);
     }
   }
