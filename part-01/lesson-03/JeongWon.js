@@ -183,3 +183,67 @@ console.log(9 % 2 === 0); // false
     }
   }
 }
+
+for (let row = 0; row < 5; row ++) {
+    let text = "";
+    for (let col = 0; col < 5; col ++) {
+        if ((col+row)%2 == 0) {
+            text += "# ";
+        } else {
+            text += ". ";
+        }
+    }
+    console.log(text);
+  }
+
+  let row = 3;
+  console.log(row%2 == 0);
+
+const command = "pause";
+
+switch (command) {
+    case "play":
+        console.log("play");
+        break;
+    case "pause":
+        console.log("pause");
+    case "stop":
+        console.log("stop");
+        break;        
+    default:
+        console.log("default");
+
+
+}
+
+function addTen(number) {
+    console.log("Function: addTen");
+    console.log(number + 10);
+    return number + 10;
+}
+
+let ten  = 10; 
+addTen(ten);
+
+let twenty = addTen(ten);
+console.log(twenty);
+
+//function 중요
+function printCheckor(rowSize, colSize) {
+for (let row = 0; row < rowSize; row ++) {
+    let text = "";
+    for (let col = 0; col < colSize; col ++) {
+        if ((col+row)%2 == 0) {
+            text += "# ";
+        } else {
+            text += ". ";
+        }
+    }
+    console.log(text);
+  }
+
+}
+
+printCheckor(3, 3);
+printCheckor(5, 5);
+printCheckor(8, 8);
