@@ -87,7 +87,70 @@ const C = [".", "#", ".", "#", "."];
 for (let i = 0; i < 2; i++) {
   if (B[4] == "#") {
     console.log(B.join(" "));
+<<<<<<< Updated upstream
     console.log(C.join(" "));
   }
 }
 console.log(B.join(" "));
+=======
+
+for (let row = 0; row < 5; row++) {
+    let text = " ";
+    for (let col = 0; col < 5; col++) {
+        if ((col + row) % 2 == 0) {
+    
+            text += "# ";
+        } else {
+            text += ". ";
+        }
+    }
+    console.log(text);
+}
+
+const command = "pause";
+switch (command) {
+    case "play":
+        console.log("play");
+        break;
+    case "pause":
+        console.log("pause");
+        //break;
+    case "stop":
+        console.log("stop");
+        break;
+    default:
+        console.log("default");
+}
+
+function addTen(number) {
+    console.log("Function: addTen");
+    console.log(number + 10);
+    return number + 10;
+}
+let ten = 10;
+addTen(ten);
+
+let twenty = addTen(ten);
+console.log(twenty); // undefined
+
+
+function printChecker ({rowSize, colSize}) {
+    console.log("Function: printChecker");
+    for (let row = 0; row < rowSize; row++) {
+        let text = " ";
+        for (let col = 0; col < colSize; col++) {
+            if ((col + row) % 2 == 0) {
+                text += "# ";
+            } else {
+                text += ". ";
+            }
+        }
+        console.log(text);
+    }
+}
+printChecker(5, 5);
+
+printChecker({ rowSize: 5, colSize: 3 });
+
+
+>>>>>>> Stashed changes
