@@ -1,8 +1,24 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 const B = ["*", ".", ".", ".", "."];
 console.log(B.join(" "));
-
+// * . . . .
+// B.length = 5, 5번 반복
 for (let i = 0; i < B.length - 1; i++) {
-  // console.log("loop" + i);
   if (B[i] == "*") {
     B[i + 1] = "*";
     console.log(B.join(" "));
@@ -12,6 +28,7 @@ for (let i = 0; i < B.length - 1; i++) {
 {
   const tracks = ["# # # # #", "#  .  .  .  #"];
 
+  // 3번 반복
   for (let row = 0; row < 3; row += 1) {
     const isEven = row % 2 === 0;
 
@@ -24,41 +41,15 @@ for (let i = 0; i < B.length - 1; i++) {
     }
   }
 }
-function printCheckor(rowSize, colSize) {
-  console.log("Function: printCheckor");
-  for (let row = 0; row < rowSize; row++) {
-    let text = "";
-    for (let col = 0; col < colSize; col++) {
-      if ((col + row) % 2 == 0) {
-        text += "# ";
-      } else {
-        text += ". ";
-      }
-    }
-    console.log(text);
-  }
-}
 
-// 3*3
-printCheckor(3, 5);
-// 5*5
-printCheckor(5, 5);
-// 8*8
-printCheckor(8, 8);
-
-const study = ["gwangyu", "jeongwon", "sayoon"];
-
-let myNumber = 1;
-
-// for (let i = 0; i <= 4; i += 1) {
-//   console.log(i);
-// }
-
+// 0: # ..
+// 1: .. #
+// 2: . #
 {
   const tracks = ["# .  .  #  .", ".  .  #  .  .", ".  #  .  .  #"];
 
   for (let row = 0; row < 5; row += 1) {
-    const i = (row + 3) % 3;
+    const i = row % 3;
     // console.log(i);
     if (i == 0) {
       console.log(tracks[0]);

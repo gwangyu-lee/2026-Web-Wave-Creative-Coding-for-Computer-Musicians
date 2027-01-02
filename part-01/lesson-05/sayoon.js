@@ -17,6 +17,7 @@ const D = ["* ", ". ", ". ", ". ", "* "];
 const E = [". ", "* ", ". ", "* ", ". "];
 const F = [". ", ". ", "* ", ". ", ". "];
 
+//2번반복
 for (let i = 0; i < 2; i++) {
     if (i%2 == 0) {
     console.log(D.join(""));
@@ -58,6 +59,8 @@ for (let i = 0; i < 5; i++) {
   }
 }
 
+// # . . # .
+// row 1, 
 
 for (let row = 0; row < 5; row++) {
   let text = "";
