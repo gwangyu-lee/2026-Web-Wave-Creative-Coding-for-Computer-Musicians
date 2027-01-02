@@ -1,0 +1,185 @@
+const study = ["gwangyu", "jeongwon", "sayoon"];
+let myNumber = 1;
+console.log(myNumber); //1
+for (const name of study) {
+    console.log(name);
+    myNumber += 1;
+}
+//1번 2번 3번
+console.log(myNumber); //4
+
+for (const i in study) {
+    console.log( (Number(i) + 1) + "번 : " + study[i]);
+}// of는 통째로 In ggkskTlr
+
+for (let i = 0; i < 3; i++) {
+    console.log(i);
+}
+
+
+{
+    let remaining = 3;
+    while (remaining > 0) {
+        console.log("while");
+        console.log(remaining);
+        remaining -= 1;
+    }
+}
+{
+    let remaining = 0;
+    do {
+        console.log("do-while");
+        console.log(remaining);
+        remaining -= 1;
+    } while (remaining > 0);
+}
+
+const isChicken = false;
+
+const chicken = 4;
+
+if (chicken == 3) {
+    console.log("if문 실행");
+} else if (chicken == 4) {
+    console.log("else if문 실행")
+} else {
+    console.log("else문 실행");
+}    //참일때만 if문 실행
+
+const score = 90;
+// 95이상 에이플 90 에이 85이상 비플러스도 가능하다
+
+{
+  let remaining = 4;
+  while (remaining > 0) {
+    console.log(remaining); // 3, 2, 1
+    remaining -= 1;
+  }
+  console.log(remaining); // 0
+}
+
+
+
+ {
+  const trackCount = 2;
+
+  if (trackCount === 0) {
+    console.log("트랙 없음");
+  } else if (trackCount === 1) {
+    console.log("트랙 1개");
+  } else {
+    console.log(`트랙 ${trackCount}개`); // "트랙 2개"
+  }
+}
+
+{
+  const tracks = ["Intro", "Verse", "Outro"];
+
+  for (const name of tracks) {
+    console.log(name);
+  }
+
+  for (const [index, name] of tracks.entries()) {
+    console.log(`${index + 1}. ${name}`); // "1. Intro", "2. Verse", "3. Outro"
+  }
+}
+
+{
+  const tracks = new Map([[1, { name: "Intro" }]]);
+
+  console.log(tracks.get(1)?.name); // "Intro"
+  console.log(tracks.get(2)?.name); // undefined
+  console.log(tracks.get(2)?.name ?? "제목 없음"); // "제목 없음"
+}
+
+
+
+{
+  const textcount = 0;
+
+  if (textcount === 0) {
+    console.log("#");
+  } else if (textcount === 1) {
+    console.log(".");
+  } else {
+    console.log(`*`); 
+  }
+
+}
+
+
+ // 스위프트플레이그라운드
+
+ {
+    console.log('# . # . #')
+    console.log('. # . # .')
+    console.log('# . # . #')
+    console.log('. # . # .')
+    console.log('# . # . #')   
+ }
+
+ {
+  const tracksnumber = ["5"];
+
+  for (const name of tracksnumber) {
+    console.log(name);
+  }
+ }
+
+
+ {
+  const trackNames = new Map();
+  trackNames.set(1, "# . # . #");
+  trackNames.set(2, ". # . # .");
+
+  console.log(trackNames.get(1));   
+  console.log(trackNames.get(2)); 
+  console.log(trackNames.get(1));   
+  console.log(trackNames.get(2));  
+  console.log(trackNames.get(1));    
+ } 
+
+console.log(8 % 2 === 0); // true
+console.log(9 % 2 === 0); // false
+
+
+{
+  const emptyCount = 0;
+  const trackCount = 2;
+
+  const emptyLabel = emptyCount === 0 ? "트랙 없음" : "트랙 있음";
+  const trackLabel = trackCount === 0 ? "트랙 없음" : "트랙 있음";
+
+  console.log(emptyLabel); // "트랙 없음"
+  console.log(trackLabel); // "트랙 있음"
+}
+
+{
+  const score = 2 + 3;
+  console.log(score);
+  console.log(score > 3);
+}
+
+{
+  const tracks = ["# . # . #", ". # . # ."];
+
+  console.log(tracks[0]);                 // "Intro"
+  console.log(tracks[1]);                 // "Verse"
+  console.log(tracks[0]);                 // "Intro"
+  console.log(tracks[1]); 
+  console.log(tracks[0]);                 // "Intro"
+}
+
+{
+  const tracks = ["# . # . #", ". # . # ."];
+
+  for (let row = 0; row < 5; row += 1) {
+    const isEven = row % 2 === 0;   // true 또는 false
+
+    if (isEven) {
+      console.log(tracks[0]);       // 짝수 줄
+    } else {
+      console.log(tracks[1]);       // 홀수 줄
+    }
+  }
+}
